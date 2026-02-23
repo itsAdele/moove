@@ -16,3 +16,5 @@ Il sistema si basa su tre pilastri fondamentali:
 1. Installa le dipendenze: `npm install`
 2. Compila il codice: `tsc`
 3. Esegui il test: `node dist/index.js`
+
+Progetto sviluppato da Adele R

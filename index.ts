@@ -60,7 +60,7 @@ class Citta implements ICitta {
     }
 }
 
-// --- Test ---
+// --- Test! ---
 const roma = new Citta("Roma");
 const m1 = new Mezzo("M01", "monopattino");
 const utente1 = new Utente("Francesca", "Bianchi", "francesca@email.com", "Carta");

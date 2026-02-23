@@ -39,7 +39,7 @@ var Citta = /** @class */ (function () {
     };
     return Citta;
 }());
-// --- Test ---
+// --- Test! ---
 var roma = new Citta("Roma");
 var m1 = new Mezzo("M01", "monopattino");
 var utente1 = new Utente("Francesca", "Bianchi", "francesca@email.com", "Carta");
